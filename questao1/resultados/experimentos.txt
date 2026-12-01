@@ -1,0 +1,78 @@
+Configuração A
+Relatório de execução
+Registros esperados (n): 2000000
+Registros carregados: 2000000
+Taxa desejada de alarmes falsos: 5%
+Tamanho do filtro (m): 12470449 posições
+Posições por identificador (k): 4
+
+Memória
+Filtro de Bloom: 11.89 MB
+Identificadores completos (strings): 116.35 MB
+Redução de memória: 89.8%
+
+Tempo
+Construção do filtro: 2.63 s
+Carga do repositório SQLite: 2.36 s
+Execução das consultas: 6.08 s
+
+Classificações
+Consultas processadas: 500000
+Dispensadas (DEFINITIVAMENTE_DESCONHECIDO): 237505
+Verificações definitivas: 262495
+  Encontrados: 250000
+  Alarmes falsos: 12495
+Taxa observada de alarmes falsos: 4.9980%
+
+Configuração B
+Relatório de execução
+Registros esperados (n): 2000000
+Registros carregados: 2000000
+Taxa desejada de alarmes falsos: 1%
+Tamanho do filtro (m): 19170117 posições
+Posições por identificador (k): 7
+
+Memória
+Filtro de Bloom: 18.28 MB
+Identificadores completos (strings): 116.35 MB
+Redução de memória: 84.3%
+
+Tempo
+Construção do filtro: 3.10 s
+Carga do repositório SQLite: 2.33 s
+Execução das consultas: 5.96 s
+
+Classificações
+Consultas processadas: 500000
+Dispensadas (DEFINITIVAMENTE_DESCONHECIDO): 247430
+Verificações definitivas: 252570
+  Encontrados: 250000
+  Alarmes falsos: 2570
+Taxa observada de alarmes falsos: 1.0280%
+
+Configuração C
+Relatório de execução
+Registros esperados (n): 2000000
+Registros carregados: 2000000
+Taxa desejada de alarmes falsos: 0.1%
+Tamanho do filtro (m): 28755176 posições
+Posições por identificador (k): 10
+
+Memória
+Filtro de Bloom: 27.42 MB
+Identificadores completos (strings): 116.35 MB
+Redução de memória: 76.4%
+
+Tempo
+Construção do filtro: 3.56 s
+Carga do repositório SQLite: 2.35 s
+Execução das consultas: 5.98 s
+
+Classificações
+Consultas processadas: 500000
+Dispensadas (DEFINITIVAMENTE_DESCONHECIDO): 249734
+Verificações definitivas: 250266
+  Encontrados: 250000
+  Alarmes falsos: 266
+Taxa observada de alarmes falsos: 0.1064%
+

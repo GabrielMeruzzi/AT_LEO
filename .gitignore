@@ -1,0 +1,10 @@
+historico.txt
+consultas.txt
+*.db
+
+resultado*.txt
+relatorio.txt
+
+docs/
+
+__pycache__/

@@ -1,0 +1,10 @@
+{
+    "historico": "dados/historico.txt",
+    "consultas": "dados/consultas.txt",
+    "saida": "resultados/resultado.txt",
+    "n": 2000000,
+    "taxa": 1,
+    "gerar_historico": 2000000,
+    "gerar_consultas": 500000,
+    "semente": 42
+}
