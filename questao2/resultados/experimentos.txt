@@ -1,0 +1,55 @@
+Cenário A
+Municípios: 100
+Conexões disponíveis: 500
+Tempo total: 0.001 s
+Memória (pico): 0.07 MB
+Conexões selecionadas: 99
+Custo final: 12395
+Conexões descartadas: 401
+
+Cenário B
+Municípios: 5000
+Conexões disponíveis: 25000
+Tempo total: 0.018 s
+Memória (pico): 3.50 MB
+Conexões selecionadas: 4999
+Custo final: 598936
+Conexões descartadas: 20001
+
+Cenário C
+Municípios: 50000
+Conexões disponíveis: 250000
+Tempo total: 0.325 s
+Memória (pico): 35.45 MB
+Conexões selecionadas: 49999
+Custo final: 5996831
+Conexões descartadas: 200001
+
+Rede desconectada
+=== CONECTA BRASIL ===
+
+Municípios analisados: 12
+Conexões disponíveis: 15
+
+Conexões selecionadas:
+
+4 - 1 | Custo: 10
+9 - 8 | Custo: 119
+2 - 1 | Custo: 167
+5 - 1 | Custo: 169
+10 - 8 | Custo: 172
+6 - 4 | Custo: 324
+8 - 7 | Custo: 441
+3 - 1 | Custo: 943
+
+----------------------------
+
+Total de conexões: 8
+Custo total: 2345
+
+Situação: PROJETO INVIÁVEL
+Grupos isolados: 4
+Grupo 1: 1, 2, 3, 4, 5, 6
+Grupo 2: 7, 8, 9, 10
+Grupo 3: 11
+Grupo 4: 12
